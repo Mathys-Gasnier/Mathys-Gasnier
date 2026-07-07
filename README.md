@@ -3,8 +3,8 @@
 Always seeking new and interesting challenges !
 
 ## Past and current experiences
-- 2025 - now - CTO at QuelBonPlan (Saint-Malo, France)
-- 2024 - now - Freelance at MGasnierDev (Remote, Dinard, France)
+- 2025 - now - CTO at QBP.solutions (Saint-Malo, France)
+- 2024 - now - Freelance at MGasnierDev (Remote, Saint-Malo, France)
 - 2024 - 3 months - Internship with Synergiz (Saint-Malo, France)
 - 2024 - 7 months - Internship with HeadChef (Remote, Seattle, US)
 
