@@ -13,8 +13,8 @@ Always seeking new and interesting challenges !
 - 2023 - Bac+2 - Développeur Web et Web Mobile (Fullstack Associate Degree)
 
 ## Languages and Tools:
-[My Skills](https://skillicons.dev/icons?i=rust,ts,regex,docker,git,html,css,java,vscode)
+[![My Skills](https://skillicons.dev/icons?i=rust,ts,regex,docker,git,html,css,java,vscode)](https://skillicons.dev)
 
 <hr/>
 
-[Mathys-Gasnier's GitHub stats](https://github-stats-extended.vercel.app/api?username=Mathys-Gasnier&theme=transparent)
+[![Mathys-Gasnier's GitHub stats](https://github-stats-extended.vercel.app/api?username=Mathys-Gasnier&theme=transparent)](https://github.com/stats-organization/github-stats-extended)
